@@ -71,5 +71,6 @@ else
 	}
 	*/
 	printf("SKV");
+	printf("\n");
 	_getch();
 }
